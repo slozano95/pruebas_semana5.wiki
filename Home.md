@@ -21,6 +21,10 @@ Welcome to the pruebas_semana5 wiki!
 1. Escenarios Post
 2. Escenarios Paginas
 3. Escenarios Tags
-3.1 Crear un nuevo tags
+3.1 Crear un nuevo tag
+3.2 Editar un tag
+3.3 Eliminar un tag
+3.4 Editar meta data de un tag
+3.5 Editar tag con un nombre largo
 4. Escenarios Miembros
 5. Escenarios Login
