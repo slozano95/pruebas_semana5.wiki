@@ -18,13 +18,13 @@ Welcome to the pruebas_semana5 wiki!
 * Funcionalidades Login
 
 ## Escenarios de pruebas
-1. Escenarios Post
-2. Escenarios Paginas
-3. Escenarios Tags
+### 1. Escenarios Post
+### 2. Escenarios Paginas
+### 3. Escenarios Tags
  * Crear un nuevo tag
  * Editar un tag
  * Eliminar un tag
  * Editar meta data de un tag
  * Editar tag con un nombre largo
-4. Escenarios Miembros
-5. Escenarios Login
+### 4. Escenarios Miembros
+### 5. Escenarios Login
