@@ -15,6 +15,6 @@ Las pruebas realizadas con esta herramientas fueron bastantes mas fáciles de im
 ## Conclusiones.
 Podemos decir que las 2 herramientas cumplen el propósito de llevar acabo las pruebas E2E, pero para entornos mas profesionales el uso de cypress seria el optimo por su difusión y adopción por la comunidad, además de presentar un entorno de administración mas completo que el que kraken carece, la generación de los reportes de las pruebas también es un punto a favor de ambos, pero la generación de un video con los pasos generados le da un plus a cypress en la ejecución.
 
-Un caso particular que nos sucedió al realizar estas pruebas es que en las pruebas manuales exploratorias que se habían hecho en la primera semana se encontró un bug evidente que fue debidamente documentado en el [issuse](https://github.com/slozano95/miso-automatizacion/issues/10)
+Un caso particular que nos sucedió al realizar estas pruebas es que en las pruebas manuales exploratorias que se habían hecho en la primera semana se encontró un bug evidente que fue debidamente documentado en el [issues](https://github.com/slozano95/miso-automatizacion/issues/10)
 
 
