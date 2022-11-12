@@ -15,6 +15,15 @@ Las pruebas realizadas con esta herramientas fueron bastantes mas fáciles de im
 ## Conclusiones.
 Podemos decir que las 2 herramientas cumplen el propósito de llevar acabo las pruebas E2E, pero para entornos mas profesionales el uso de cypress seria el optimo por su difusión y adopción por la comunidad, además de presentar un entorno de administración mas completo que el que kraken carece, la generación de los reportes de las pruebas también es un punto a favor de ambos, pero la generación de un video con los pasos generados le da un plus a cypress en la ejecución.
 
-Un caso particular que nos sucedió al realizar estas pruebas es que en las pruebas manuales exploratorias que se habían hecho en la primera semana se encontró un bug evidente que fue debidamente documentado en el [issues](https://github.com/slozano95/miso-automatizacion/issues/10)
+Un caso particular que nos sucedió al realizar estas pruebas es que en las pruebas manuales exploratorias que se habían hecho en la primera semana se encontró un bug evidente que fue debidamente documentado en el [issues](https://github.com/slozano95/miso-automatizacion/issues/10) y se esperaba replicar la prueba usando esta herramientas y que generara el error, pero no fue así la prueba se ejecuto satisfactoriamente, y esto fue posible gracias a que el botón que inicialmente no veíamos para actualizar en realidad si existe lo que pasa es que al renderizar el nombre largo este desplaza al botón y queda inaccesible para un humano.
+
+![image](https://user-images.githubusercontent.com/111307672/201493315-adf90203-b87b-450a-8ff7-8e00c9e8eeb1.png)
+
+si se hace un zoom menos. esta el botón
+
+![image](https://user-images.githubusercontent.com/111307672/201493373-06080bbe-7436-4660-9eeb-16f8a9254b4d.png)
+
+
+
 
 
