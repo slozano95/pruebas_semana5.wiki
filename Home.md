@@ -28,3 +28,18 @@ Welcome to the pruebas_semana5 wiki!
  * Editar tag con un nombre largo
 ### 4. Escenarios Miembros
 ### 5. Escenarios Login
+
+## Acceso Script de pruebas por Herramienta
+## Cypress
+### 1. Escenarios Post
+### 2. Escenarios Paginas
+### 3. Escenarios Tags
+ * [Crear un nuevo tag](https://github.com/slozano95/pruebas_semana5/blob/main/monkey-cypress/cypress/e2e/monkey/ghost_create_tag.cy.js)
+ * [Editar un tag](https://github.com/slozano95/pruebas_semana5/blob/main/monkey-cypress/cypress/e2e/monkey/ghost_edit_tag.cy.js)
+ * [Eliminar un tag](https://github.com/slozano95/pruebas_semana5/blob/main/monkey-cypress/cypress/e2e/monkey/ghost_delete_tag.cy.js)
+ * [Editar meta data de un tag](https://github.com/slozano95/pruebas_semana5/blob/main/monkey-cypress/cypress/e2e/monkey/ghost_edit_meta_data_tag.cy.js)
+ * [Editar tag con un nombre largo](https://github.com/slozano95/pruebas_semana5/blob/main/monkey-cypress/cypress/e2e/monkey/ghost_edit_tag_long_name.cy.js)
+### 4. Escenarios Miembros
+### 5. Escenarios Login
+
+
