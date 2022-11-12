@@ -10,3 +10,9 @@ Welcome to the pruebas_semana5 wiki!
 | Richard Alexander Acevedo Ramírez   | r.acevedor@uniandes.edu.co   | 
 | Oscar Arley Sanchez | oa.sanchez2@uniandes.edu.co |
 
+## Funcionalidades bajo pruebas
+* Funcionalidades Posts
+* Funcionalidades Paginas
+* Funcionalidades Tags
+* Funcionalidades Miembros 
+* Funcionalidades Login
