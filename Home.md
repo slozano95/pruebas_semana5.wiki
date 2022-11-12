@@ -10,5 +10,6 @@ En cuanto a la estructuración de la prueba en si es bastante interesante usando
 
 
 ### Cypress
+Las pruebas realizadas con esta herramientas fueron bastantes mas fáciles de implementar ya que tanto la instalación de la herramienta fue mucho mas fácil y la construcción de la prueba igualmente mas fácil, se encontró buena documentación de la herramienta que permitió corregir o adecuar ciertas sentencias necesarias para la interacción con el entorno de ghost, la construcción es mucho mas técnica que la hecha en kraken pero ya que no se uso el lenguaje Gherkin, también se pudo observar que cypress es mas sensible en cuanto al búsquedas en el dom algunas instrucciones que servían perfectamente en kraken la realizarlas en cypress, no funcionaban y se debían especificar mas la búsqueda de la etiqueta.
 
 
