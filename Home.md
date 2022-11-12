@@ -42,4 +42,15 @@ Welcome to the pruebas_semana5 wiki!
 ### 4. Escenarios Miembros
 ### 5. Escenarios Login
 
+## Kraken
+### 1. Escenarios Post
+### 2. Escenarios Paginas
+### 3. Escenarios Tags
+ * [Crear un nuevo tag](https://github.com/slozano95/pruebas_semana5/blob/main/kraken/features/ghost_create_tag.feature)
+ * [Editar un tag](https://github.com/slozano95/pruebas_semana5/blob/main/kraken/features/ghost_edit_tag.feature)
+ * [Eliminar un tag](https://github.com/slozano95/pruebas_semana5/blob/main/kraken/features/ghost_delete_tag.feature)
+ * [Editar meta data de un tag](https://github.com/slozano95/pruebas_semana5/blob/main/kraken/features/ghost_edit_meta_data_tag.feature)
+ * [Editar tag con un nombre largo](https://github.com/slozano95/pruebas_semana5/blob/main/kraken/features/ghost_edit_tag_long_name.feature)
+### 4. Escenarios Miembros
+### 5. Escenarios Login
 
