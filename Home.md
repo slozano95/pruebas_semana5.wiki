@@ -21,5 +21,6 @@ Welcome to the pruebas_semana5 wiki!
 1. Escenarios Post
 2. Escenarios Paginas
 3. Escenarios Tags
+3.1 Crear un nuevo tags
 4. Escenarios Miembros
 5. Escenarios Login
