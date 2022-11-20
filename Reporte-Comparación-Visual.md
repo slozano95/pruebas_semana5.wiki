@@ -36,5 +36,8 @@ Una vez cargado el proyecto en visual studio code.
 
 ![image](https://user-images.githubusercontent.com/111307672/202925257-dbb71b16-d665-46a2-b36a-a1fc163efc32.png)
 
+Ubicamos el archivo config.json
+
+![image](https://user-images.githubusercontent.com/111307672/202925383-1e7be9f6-3c13-4dc3-9d15-bc696c8b244f.png)
 
 
