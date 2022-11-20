@@ -1,0 +1,19 @@
+# Semana 6
+
+## Reporte Comparación visual.
+
+Con el fin de realizar la comparación visual de cada uno de los pasos generados de una versión a otra se ha realizado una modificación al reporte inicial generado por la aplicación Resemblejs, que permite realizar la comparación de imágenes inicialmente tomadas haciendo uso de la aplicación playwright.
+
+Por tanto, se realizo una modificación con el fin de dada las 2 rutas de las imágenes a compara de las versiones en proceso de regresión visual, A aplicación lee la estructura de carpetas y archivos, con este insumo realiza la construcción del reporte html comparando de cada escenario el paso a paso realizado.
+
+Para llevar a cabo esta ejecución debemos cumplir con las siguientes premisas.
+
+1. Ubicar el directorio donde se han generado las imágenes tomadas de cada versión. Como se ha indicado an pasos anteriores para ejecución de los escenarios de cada herramienta. un ejemplo de esta estructura es la siguiente.
+
+![image](https://user-images.githubusercontent.com/111307672/202924058-15262c74-ea35-49fd-b709-0885c0fb72a2.png)
+
+Esta imagen podemos identificar la carpeta "screenshots" en la raíz del proyecto allí es donde la ejecución de las pruebas por ejemplo con "Kranken", a dejado depositaba nuestras screenshots de cada paso, identifiado con la versión en la aplicación objeto de las pruebas en este caso Ghost versiones (3.42) y (5.22.10).
+![image](https://user-images.githubusercontent.com/111307672/202924324-de5dcb3a-922d-4833-aea7-05f5d2225df5.png)
+
+
+
