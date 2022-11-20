@@ -45,3 +45,9 @@ En este debemos cambiar tres parámetros
 * versionBefore: Esta se configura la ruta donde encontramos los pantallazos de la versión uno a comparar. Ejemplo (../screenshots/Version 5.22.10), como vemos en este caso es una ruta relativa ya que la carpeta raíz donde se encuentran las imagenes esta un nivel anterior donde esta el archivo de configuración.
 * versionAfter: Esta se configura la ruta donde se encuentra los pantallazos de la versión dos a comparar. Ejemplo (../screenshots/Version 3.42), como vemos en este caso es una ruta relativa ya que la carpeta raíz donde se encuentran las imagenes esta un nivel anterior donde esta el archivo de configuración.
 
+Una vez terminados los cambios guardamos y cerramos el archivo.
+
+Teniendo lo anterior listo ahora simplemente corremos nuestro reporte para que sea generado. para esto abrimos una venta de comandos desde visual studio code.
+![image](https://user-images.githubusercontent.com/111307672/202926467-f8b2a9e3-05bb-42e8-89b7-18a04da44238.png)
+
+ 
