@@ -50,5 +50,10 @@ Una vez terminados los cambios guardamos y cerramos el archivo.
 Teniendo lo anterior listo ahora simplemente corremos nuestro reporte para que sea generado. para esto abrimos una venta de comandos desde visual studio code.
 ![image](https://user-images.githubusercontent.com/111307672/202926495-8db378b5-4e1c-4c88-b349-7146ec061dca.png)
 
+Esto nos desplegara la consola de comandos 
+![image](https://user-images.githubusercontent.com/111307672/202926542-1a7f80fb-b7fa-41bb-9ccd-c9bed4020b95.png)
+
+En donde ingresamos el comando "node index.js"
+![image](https://user-images.githubusercontent.com/111307672/202926568-d2df8341-a171-4c58-bf00-4f82f0128235.png)
 
  
