@@ -12,6 +12,19 @@ Para llevar a cabo esta ejecución debemos cumplir con las siguientes premisas.
 
 ![image](https://user-images.githubusercontent.com/111307672/202924058-15262c74-ea35-49fd-b709-0885c0fb72a2.png)
 
+Una vez termine la ejecución veremos algo lo siguiente.
+![image](https://user-images.githubusercontent.com/111307672/202926674-e5bcef64-e2dc-474a-8f2d-48d6291aecd5.png)
+
+El proceso anterior generara una carpeta con un consecutivo en la carpeta "result", del proyectó. Creara una carpeta por cada ejecución que hagamos.
+![image](https://user-images.githubusercontent.com/111307672/202926763-74115b63-2761-4284-bfb1-df59f5bbe526.png)
+
+Una forma facil de llegar a este reporte es danco clic derecho encima de la carpeta generado y luego dando clic en la opcion "Mostrar en el explorador de archivos"
+![image](https://user-images.githubusercontent.com/111307672/202926802-0ddaba40-5667-4503-a613-3b276a557cd2.png)
+
+
+
+
+
 Esta imagen podemos identificar la carpeta "screenshots" en la raíz del proyecto allí es donde la ejecución de las pruebas por ejemplo con "Kranken", a dejado depositaba nuestras screenshots de cada paso, identifiado con la versión en la aplicación objeto de las pruebas en este caso Ghost versiones (3.42) y (5.22.10).
 ![image](https://user-images.githubusercontent.com/111307672/202924324-de5dcb3a-922d-4833-aea7-05f5d2225df5.png)
 
