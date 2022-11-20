@@ -40,4 +40,8 @@ Ubicamos el archivo config.json
 
 ![image](https://user-images.githubusercontent.com/111307672/202925383-1e7be9f6-3c13-4dc3-9d15-bc696c8b244f.png)
 
+En este debemos cambiar tres parámetros
+* titulo: En este podemos colocar el titulo que tendrá nuestro reporte al momento de generarlo.
+*versionBefore: Esta va ser la ruta donde encontramos los pantallazos 
+*versionAfter:
 
