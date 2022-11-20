@@ -26,5 +26,5 @@ Y dentro de cada una de estas encontramos los escenarios generados para cada fun
 Por ultimo, dentro de estos encontramos las imágenes que se van a comparar.
 ![image](https://user-images.githubusercontent.com/111307672/202924991-1a7e415b-ac80-49ed-8f6e-fe94f7222600.png)
 
-
+## Ejecutar Reporte
 
