@@ -42,6 +42,6 @@ Ubicamos el archivo config.json
 
 En este debemos cambiar tres parámetros
 * titulo: En este podemos colocar el titulo que tendrá nuestro reporte al momento de generarlo.
-*versionBefore: Esta se configura la ruta donde encontramos los pantallazos de la versión uno a comparar
-*versionAfter: Esta se configura la ruta donde se encuentra los pantallazos de la versión dos a comparar
+* versionBefore: Esta se configura la ruta donde encontramos los pantallazos de la versión uno a comparar
+* versionAfter: Esta se configura la ruta donde se encuentra los pantallazos de la versión dos a comparar
 
