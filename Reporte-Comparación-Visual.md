@@ -83,6 +83,10 @@ Generara una carpeta en el directorio "result" del proyecto, generara una por ca
 
 ![image](https://user-images.githubusercontent.com/111307672/202926923-95772519-9a46-48d0-835b-84553334bcea.png)
 
+Una manera fácil de ir a la ruta del reporte es dando clic derecho a la carpeta del reporte generado y luegp dando clic en la opción "Mostrar en el explorador de archivos"
+
+![image](https://user-images.githubusercontent.com/111307672/202926979-937a85ab-93db-4ced-a782-b8ace018491b.png)
+
 
 
 
