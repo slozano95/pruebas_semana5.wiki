@@ -15,5 +15,8 @@ Para llevar a cabo esta ejecución debemos cumplir con las siguientes premisas.
 Esta imagen podemos identificar la carpeta "screenshots" en la raíz del proyecto allí es donde la ejecución de las pruebas por ejemplo con "Kranken", a dejado depositaba nuestras screenshots de cada paso, identifiado con la versión en la aplicación objeto de las pruebas en este caso Ghost versiones (3.42) y (5.22.10).
 ![image](https://user-images.githubusercontent.com/111307672/202924324-de5dcb3a-922d-4833-aea7-05f5d2225df5.png)
 
+Si ingresamos a una de las versiones encontraremos los subdirectorios con las funcionalidades en pruebas. Ejemplo (Member, Post, Page, Tags ..)
+![image](https://user-images.githubusercontent.com/111307672/202924595-274acafb-31c9-4c01-b0d0-328352d26299.png)
+
 
 
