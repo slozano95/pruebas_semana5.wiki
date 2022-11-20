@@ -56,4 +56,7 @@ Esto nos desplegara la consola de comandos
 En donde ingresamos el comando "node index.js"
 ![image](https://user-images.githubusercontent.com/111307672/202926568-d2df8341-a171-4c58-bf00-4f82f0128235.png)
 
- 
+ Esto iniciara el proceso de generación del reporte.
+![image](https://user-images.githubusercontent.com/111307672/202926645-da8fc07d-fe8a-498d-8c0a-cd65a123c62e.png)
+
+
