@@ -28,3 +28,13 @@ Por ultimo, dentro de estos encontramos las imágenes que se van a comparar.
 
 ## Ejecutar Reporte
 
+Para esto una vez descargado el repositorio y generadas las pruebas para cada versión ya sea con Kraken o Cypress. Debemos abrir con la aplicación VSCode la carpeta del proyecto "TestResemble".
+
+![image](https://user-images.githubusercontent.com/111307672/202925174-06cfecea-e1a3-44e8-841b-350aafbbcfe5.png)
+
+Una vez cargado el proyecto en visual studio code.
+
+![image](https://user-images.githubusercontent.com/111307672/202925257-dbb71b16-d665-46a2-b36a-a1fc163efc32.png)
+
+
+
