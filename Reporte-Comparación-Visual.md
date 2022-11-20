@@ -87,6 +87,12 @@ Una manera fácil de ir a la ruta del reporte es dando clic derecho a la carpeta
 
 ![image](https://user-images.githubusercontent.com/111307672/202926979-937a85ab-93db-4ced-a782-b8ace018491b.png)
 
+ingresamos a la carpeta.
+
+![image](https://user-images.githubusercontent.com/111307672/202927009-1d2e1057-2196-4f58-848c-ba968b65bbdb.png)
+
+allí encontraremos las imágenes que han sido comparadas y un archivo con nombre "report.html" al cual damos doble clic y se abrirá en el navegador.
+
 
 
 
