@@ -16,6 +16,7 @@ Esta imagen podemos identificar la carpeta "screenshots" en la raíz del proyect
 ![image](https://user-images.githubusercontent.com/111307672/202924324-de5dcb3a-922d-4833-aea7-05f5d2225df5.png)
 
 Si ingresamos a una de las versiones encontraremos los subdirectorios con las funcionalidades en pruebas. Ejemplo (Member, Post, Page, Tags ..)
+
 ![image](https://user-images.githubusercontent.com/111307672/202924595-274acafb-31c9-4c01-b0d0-328352d26299.png)
 
 
