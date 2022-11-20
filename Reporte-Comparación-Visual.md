@@ -64,12 +64,25 @@ Teniendo lo anterior listo ahora simplemente corremos nuestro reporte para que s
 ![image](https://user-images.githubusercontent.com/111307672/202926495-8db378b5-4e1c-4c88-b349-7146ec061dca.png)
 
 Esto nos desplegara la consola de comandos 
+
 ![image](https://user-images.githubusercontent.com/111307672/202926542-1a7f80fb-b7fa-41bb-9ccd-c9bed4020b95.png)
 
 En donde ingresamos el comando "node index.js"
+
 ![image](https://user-images.githubusercontent.com/111307672/202926568-d2df8341-a171-4c58-bf00-4f82f0128235.png)
 
  Esto iniciara el proceso de generación del reporte.
+
 ![image](https://user-images.githubusercontent.com/111307672/202926645-da8fc07d-fe8a-498d-8c0a-cd65a123c62e.png)
+
+Una vez terminado el proceso.
+
+![image](https://user-images.githubusercontent.com/111307672/202926877-c34019b1-145a-4ac6-9c06-22b261da8448.png)
+
+Generara una carpeta en el directorio "result" del proyecto, generara una por cada ejecución que hagamos.
+
+![image](https://user-images.githubusercontent.com/111307672/202926923-95772519-9a46-48d0-835b-84553334bcea.png)
+
+
 
 
