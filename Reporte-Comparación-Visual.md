@@ -93,6 +93,11 @@ ingresamos a la carpeta.
 
 allí encontraremos las imágenes que han sido comparadas y un archivo con nombre "report.html" al cual damos doble clic y se abrirá en el navegador.
 
+![image](https://user-images.githubusercontent.com/111307672/202927102-1fb6b884-c5ad-4009-ba32-7af7ce28b397.png)
+
+En este reporte podemos navegar en la comparacion de los pantallazos de cada uno de los pasos generados en los escenarios de pruebas. También podemos determinar el porcentaje de diferencia entre una y otra y en que lugar de esta las podemos ver.
+
+![image](https://user-images.githubusercontent.com/111307672/202927168-afc443b2-c927-45b6-9607-a45df7a1ad21.png)
 
 
 
