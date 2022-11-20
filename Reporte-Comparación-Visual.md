@@ -19,5 +19,9 @@ Si ingresamos a una de las versiones encontraremos los subdirectorios con las fu
 
 ![image](https://user-images.githubusercontent.com/111307672/202924595-274acafb-31c9-4c01-b0d0-328352d26299.png)
 
+Y dentro de cada una de estas encontramos los escenarios generados para cada funcionalidad. Ejemplo (CreateMember, CreateMemberIncorrect)
 
+![image](https://user-images.githubusercontent.com/111307672/202924694-27d0dbdc-06fe-4538-a19f-a262ec7a86af.png)
+
+Por ultimo, dentro de estos encontramos las imágenes que se van a comparar.
 
