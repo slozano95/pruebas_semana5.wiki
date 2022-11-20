@@ -67,6 +67,10 @@ Esto nos desplegara la consola de comandos
 
 ![image](https://user-images.githubusercontent.com/111307672/202926542-1a7f80fb-b7fa-41bb-9ccd-c9bed4020b95.png)
 
+Si es la primera vez que ejecuta estas pruebas del proyecto, se deben de instalar las dependencias con el comando `NPM INSTALL`
+
+![image](https://user-images.githubusercontent.com/32427075/202928876-996ee810-3038-4dbc-afbb-230512cf44b7.png)
+
 En donde ingresamos el comando "node index.js"
 
 ![image](https://user-images.githubusercontent.com/111307672/202926568-d2df8341-a171-4c58-bf00-4f82f0128235.png)
