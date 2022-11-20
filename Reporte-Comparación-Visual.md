@@ -48,6 +48,7 @@ En este debemos cambiar tres parámetros
 Una vez terminados los cambios guardamos y cerramos el archivo.
 
 Teniendo lo anterior listo ahora simplemente corremos nuestro reporte para que sea generado. para esto abrimos una venta de comandos desde visual studio code.
-![image](https://user-images.githubusercontent.com/111307672/202926467-f8b2a9e3-05bb-42e8-89b7-18a04da44238.png)
+![image](https://user-images.githubusercontent.com/111307672/202926495-8db378b5-4e1c-4c88-b349-7146ec061dca.png)
+
 
  
