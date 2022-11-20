@@ -42,6 +42,6 @@ Ubicamos el archivo config.json
 
 En este debemos cambiar tres parámetros
 * titulo: En este podemos colocar el titulo que tendrá nuestro reporte al momento de generarlo. Ejemplo (Ghost)
-* versionBefore: Esta se configura la ruta donde encontramos los pantallazos de la versión uno a comparar. Ejemplo (../screenshots/Version 5.22.10)
-* versionAfter: Esta se configura la ruta donde se encuentra los pantallazos de la versión dos a comparar. Ejemplo (../screenshots/Version 3.42)
+* versionBefore: Esta se configura la ruta donde encontramos los pantallazos de la versión uno a comparar. Ejemplo (../screenshots/Version 5.22.10), como vemos en este caso es una ruta relativa ya que la carpeta raíz donde se encuentran las imagenes esta un nivel anterior donde esta el archivo de configuración.
+* versionAfter: Esta se configura la ruta donde se encuentra los pantallazos de la versión dos a comparar. Ejemplo (../screenshots/Version 3.42), como vemos en este caso es una ruta relativa ya que la carpeta raíz donde se encuentran las imagenes esta un nivel anterior donde esta el archivo de configuración.
 
