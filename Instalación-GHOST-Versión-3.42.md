@@ -25,8 +25,8 @@ Para nuestro ejemplo es: http://localhost:3001/
 
 ¡ IMPORTANTE ! : Se debe crear el usuario bajo las siguientes credenciales, de lo contrario se deberá modificar el properties.json para las pruebas de KRAKEN con la información correspondiente.
 
-Emailadress: **richardacevedo98@gmail.com**
-Password:    **0123456789**
+- Email adress: **richardacevedo98@gmail.com**
+- Password:    **0123456789**
 
 ![image](https://user-images.githubusercontent.com/32427075/202941511-ded7ee64-d9dd-42ef-b37d-3b67c941a307.png)
 
