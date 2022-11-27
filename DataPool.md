@@ -92,6 +92,7 @@ Donde el nombre del campo se mantiene, y el contenido representa un tipo de dato
 Para el caso anterior, tenemos 4 campos, todos de tipo string y sus tamaños serían respectivamente: 3 caractéres, 3 caractéres, 10 caractéres y 301 caractéres.
 
 Cada tipo de dato se mapea dentro del `DataPool` a una expresión de generación de datos de la librería `faker-js` como se muestra a continuación:
+
 <img width="514" alt="image" src="https://user-images.githubusercontent.com/5178713/204128261-e67faf28-09b3-40bc-9481-83dcf20fa7d0.png">
 
 ### Implementación desde DataPool
