@@ -89,7 +89,7 @@ Un schema de ejemplo es:
 }]
 ```
 Donde el nombre del campo se mantiene, y el contenido representa un tipo de dato separado por un `_` del tamaño del dato a generar.
-Para el caso anterior, tenemos 4 campos, todos de tipo string y sus tamaños serían respectivamente: 3 caractéres, 3 caractéres, 10 caractéres y 301 caractéres.
+Para el caso anterior, tenemos 4 campos, todos de tipo string y sus tamaños serían respectivamente: 3 caracteres, 3 caracteres, 10 caracteres y 301 caracteres.
 
 Cada tipo de dato se mapea dentro del `DataPool` a una expresión de generación de datos de la librería `faker-js` como se muestra a continuación:
 
