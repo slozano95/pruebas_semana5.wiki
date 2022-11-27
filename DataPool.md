@@ -59,6 +59,11 @@ Debemos utilizar la expresión `cy.readFile` para leer el archivo desde Cypress 
 cy.readFile('./mocks/13.json').then((fileData) => {
      DataPool.prepare(PoolOrigin.APriori, fileData);
 })
+
+### Escenarios
+
+[Escenarios generados - Documento Excel para descargar](https://github.com/slozano95/pruebas_semana5/blob/main/generacionDatos/Reporte_120_Escenarios.xlsx)
+
 ```
 ***
 
@@ -73,6 +78,11 @@ Debemos utilizar la expresión `DataPool.prepare` con el `PoolOrigin.Pseudo` y l
 ```
 var mockarooUrl = "https://my.api.mockaroo.com/users.json?key=79ad7410";
 await DataPool.prepare(PoolOrigin.Pseudo, mockarooUrl);
+
+### Escenarios
+
+[Escenarios generados - Documento Excel para descargar](https://github.com/slozano95/pruebas_semana5/blob/main/generacionDatos/Reporte_120_Escenarios.xlsx)
+
 ```
 ***
 
@@ -101,5 +111,10 @@ Debemos utilizar la expresión `cy.readFile` para leer el archivo desde Cypress 
 cy.readFile('./mock_structs/90.json').then((fileData) => {
     DataPool.prepare(PoolOrigin.Random, fileData);
 })
+
+### Escenarios
+
+[Escenarios generados - Documento Excel para descargar](https://github.com/slozano95/pruebas_semana5/blob/main/generacionDatos/Reporte_120_Escenarios.xlsx)
+
 ```
 ***
